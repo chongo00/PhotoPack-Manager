@@ -1,0 +1,5 @@
+{
+  "name": "PhotoPack Manager",
+  "description": "A professional mobile-style photo gallery management application. Organize images into packs of up to 100, assign them to clients with custom color coding, and manage client contact information effortlessly.",
+  "requestFramePermissions": []
+}
